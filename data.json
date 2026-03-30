@@ -1,0 +1,61 @@
+{
+    "music_title": "Escondendo o Ouro",
+    "music_artist": "Zé Neto & Cristiano",
+    "music_file": "assets\/music\/musica.mp3",
+    "couple_he": "Fulano",
+    "couple_she": "Fulana",
+    "start_date": "2024-04-01",
+    "special_message": "Existe uma teoria do fio invisível, que diz que o universo mantém duas pessoas afastadas até o momento certo. Quando finalmente se encontram, tudo parece conspirar em coincidências perfeitas. Se apenas um detalhe tivesse sido diferente, talvez nunca tivessem cruzado seus caminhos. E, ainda assim, o universo se alinha, e elas compreendem que tudo o que viveram antes não foi por acaso, foi o coração se preparando, pacientemente, para que pudessem estar juntos exatamente agora.",
+    "album_image": "assets\/img\/thumb.jpg",
+    "about_bg": "assets\/img\/date.jpg",
+    "intro_sender": "Fulano",
+    "spin_options": [
+        "Seu olhar",
+        "Nossa conexão",
+        "Seu sorriso",
+        "Seu carinho",
+        "Seu cuidado",
+        "Seu cheiro"
+    ],
+    "album_data": {
+        "title": "Saudades de momentos 😔",
+        "description": "Muitos momentos bons que queríamos que fossem eternos infelizmente passam, e nós restam só as lembranças ❤️",
+        "images": [
+            {
+                "src": "assets\/img\/1.jpg",
+                "title": "Momento 1",
+                "description": "Descrição do momento 1"
+            },
+            {
+                "src": "assets\/img\/2.jpg",
+                "title": "Momento 2",
+                "description": "Descrição do momento 2"
+            },
+            {
+                "src": "assets\/img\/3.jpg",
+                "title": "Momento 3",
+                "description": "Descrição do momento 3"
+            },
+            {
+                "src": "assets\/img\/4.jpg",
+                "title": "Momento 4",
+                "description": "Descrição do momento 4"
+            },
+            {
+                "src": "assets\/img\/5.jpg",
+                "title": "Momento 5",
+                "description": "Descrição do momento 5"
+            }
+        ]
+    },
+    "sky_quote": "O céu quando nossos mundos se colidiram ❤️",
+    "sky_location": "GOIANÉSIA, GO, BRASIL",
+    "sky_date": "2024-04-01",
+    "sky_time": "22:00",
+    "sky_latitude": "-15.3259ºS",
+    "sky_longitude": "-49.1173ºW",
+    "bgcolor": "#921632",
+    "bgcolor2": "#0a0a0a",
+    "romantic_phrase": "Frase romântica ❤️",
+    "popcolor": "#e71d4f"
+}

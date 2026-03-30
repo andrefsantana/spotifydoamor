@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Nosso App">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/logo.png">
+    <link rel="apple-touch-icon" href="assets/img/logo.jpg">
+    <link rel="apple-touch-startup-image" href="assets/img/logo.jpg">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#121212">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Nosso App ❤️">
+    <meta property="og:description" content="Alguem preparou um presente especial pra você ❤️. Clique aqui e descubra!">
+    <meta property="og:image" content="assets/img/logo.png">
+    <title>Nosso App</title>
+    <link rel="manifest" href="manifest.json">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/intro.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="top-bar">
+            <button class="close-btn" data-aos="flip-left" onclick="redirect()">X</button>
+            <span class="wrapped" data-aos="flip-left">Wrapped</span>
+        </div>
+        <div class="card" data-aos="fade-up">
+            <h1><span class="name" id="introName">Ele</span> preparou um<br><span class="highlight">presente</span>
+                especial!</h1>
+            <p>Um presente cheio de significado<br>para relembrar a história de vocês</p>
+            <button class="btn" onclick="redirect()">Ver Presente</button>
+        </div>
+        <div class="bottom-nav">
+            <div class="nav-item active">
+                <img src="assets/img/home.png">
+                <p>Início</p>
+            </div>
+            <div class="nav-item">
+                <img src="assets/img/buscar.png">
+                <p>Buscar</p>
+            </div>
+            <div class="nav-item">
+                <img src="assets/img/biblio.png">
+                <p>Sua biblioteca</p>
+            </div>
+            <div class="nav-item">
+                <img src="assets/img/criar.png">
+                <p>Criar</p>
+            </div>
+        </div>
+    </div>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        function redirect() {
+            window.location.href = "nossoapp.html";
+        }
+        AOS.init();
+
+        // Load dynamic data
+        fetch('get_data.php?v=' + new Date().getTime())
+            .then(response => response.json())
+            .then(data => {
+                if (data.intro_sender) {
+                    const el = document.getElementById('introName');
+                    if (el) el.innerText = data.intro_sender;
+                }
+            })
+            .catch(e => console.error(e));
+
+        // Registro do Service Worker para PWA
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('sw.js')
+                    .then(registration => {
+                        console.log('ServiceWorker registrado com sucesso:', registration.scope);
+                    })
+                    .catch(error => {
+                        console.log('Falha ao registrar ServiceWorker:', error);
+                    });
+            });
+        }
+    </script>
+</body>
+
+</html>
