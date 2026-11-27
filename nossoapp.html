@@ -3,6 +3,12 @@
 
 <head>
     <meta charset="UTF-8">
+    <script>
+        // Marca quando está aberto como app instalado (PWA) para ajustar o topo no iPhone
+        if (window.navigator.standalone || window.matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches) {
+            document.documentElement.classList.add('pwa');
+        }
+    </script>
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="Nosso App">
